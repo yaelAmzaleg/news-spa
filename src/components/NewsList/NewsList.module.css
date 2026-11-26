@@ -1,1 +1,13 @@
-/* Styles of NewsList - design it here */
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.loading {
+  margin: 40px 0;
+  text-align: center;
+  font-size: 18px;
+  color: #475569;
+}

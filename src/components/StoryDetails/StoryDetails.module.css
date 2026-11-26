@@ -1,1 +1,64 @@
-/* Styles of StoryDetails - design it here */
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 24px auto;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.media {
+  margin: 0;
+  width: 100%;
+  height: 360px;
+  background-color: #f1f5f9;
+  overflow: hidden;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 24px 12px 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.author {
+  margin: 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 12px 24px 24px 24px;
+}
+
+.description {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.content {
+  margin: 0;
+  font-size: 16px;
+  color: #334155;
+}
